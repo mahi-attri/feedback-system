@@ -1,4 +1,0 @@
-Approach,Accuracy,JSON Validity,Valid Samples
-Zero-Shot Direct,90.0%,100.0%,10/10
-Few-Shot with Examples,80.0%,100.0%,10/10
-Chain-of-Thought with Criteria,80.0%,100.0%,10/10
