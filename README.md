@@ -2,7 +2,7 @@
 
 A production-ready, AI-powered feedback system with dual dashboards (User & Admin) built with Next.js, TypeScript, and Groq AI (Llama 3.3).
 
-## 🎯 Project Overview
+## Project Overview
 
 This project implements a two-dashboard system for collecting and managing customer feedback with AI-powered insights.
 
@@ -21,7 +21,7 @@ This project implements a two-dashboard system for collecting and managing custo
 - Analytics and filtering
 - Auto-refresh every 10 seconds
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 feedback-system/
@@ -47,7 +47,7 @@ feedback-system/
 - **Validation:** Zod schemas
 - **Deployment:** Vercel-ready
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -98,7 +98,7 @@ yarn dev
 - User Dashboard: http://localhost:3000/user
 - Admin Dashboard: http://localhost:3000/admin
 
-## 📦 Deployment
+## Deployment
 
 ### Deploy to Vercel
 
@@ -121,13 +121,6 @@ vercel env add GEMINI_API_KEY
 ```bash
 vercel --prod
 ```
-
-### Alternative: GitHub Integration
-
-1. Push code to GitHub
-2. Import repository in Vercel dashboard
-3. Add `GEMINI_API_KEY` in project settings
-4. Deploy
 
 ## 🔧 Technical Implementation
 
@@ -242,7 +235,7 @@ Retrieve all feedback and statistics
    - Submit very long review (>5000 chars)
    - Test network failure handling
 
-## 🎨 Design Decisions
+## Design Decisions
 
 ### Why Next.js App Router?
 - Modern React features
@@ -255,12 +248,6 @@ Retrieve all feedback and statistics
 - No database required for demo
 - Easy to understand
 - Fast performance
-
-### Why Gemini API?
-- Free tier available
-- Fast inference
-- Good JSON generation
-- Reliable performance
 
 ### Why Zod Validation?
 - Type-safe schemas
@@ -289,23 +276,8 @@ Retrieve all feedback and statistics
 - [ ] Rate limiting
 - [ ] Caching layer
 
-## 🐛 Known Limitations
 
-- Data resets on server restart (in-memory storage)
-- No authentication (admin dashboard is public)
-- Limited to 200 reviews before performance degradation
-- No pagination on admin dashboard
-- Single-instance deployment (no horizontal scaling)
 
-## 📝 License
-
-MIT
-
-## 👤 Author
-
-Developed for Fynd AI Intern Assessment
-
----
 
 **Note:** This is a demo/assessment project. For production use, implement:
 - Real database
